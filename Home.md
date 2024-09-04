@@ -1,3 +1,6 @@
 Welcome to the JSPiggy wiki!
 
-Test documetation goes here.
+Test documentation goes here.
+
+![512x512](https://github.com/user-attachments/assets/3c41e227-19da-41d6-834d-db9f51f083ab)
+
