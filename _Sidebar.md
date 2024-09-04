@@ -1,3 +1,3 @@
-* [Welcome](./Home.md)
-* [Getting Started](./Getting-Started.md)
-* [Account Management](./Getting-Started.md)
+* [Welcome](./Home)
+* [Getting Started](./Getting-Started)
+* [Account Management](./Account-Management)
