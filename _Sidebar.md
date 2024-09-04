@@ -1,2 +1,2 @@
-[Welcome](./Home)
-[Getting Started](./Getting-Started)
+* [Welcome](./Home)
+* [Getting Started](./Getting-Started)
